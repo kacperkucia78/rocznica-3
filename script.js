@@ -1,9 +1,9 @@
 // ===== USTAWIENIA STRONY — zmień te wartości na swoje =====
 const CONFIG = {
-  imie1: "Twoje imię",
-  imie2: "Jej imię",
+  imie1: "Kacper",
+  imie2: "Emilka",
   pin: "2007", // tutaj wpisz swój 4-cyfrowy kod
-  dataPoczatku: "2023-06-12" // format RRRR-MM-DD
+  dataPoczatku: "2024-12-13" // format RRRR-MM-DD
 };
 
 document.title = `${CONFIG.imie1} & ${CONFIG.imie2} — nasza historia`;
