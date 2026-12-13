@@ -1,0 +1,21 @@
+NASZA HISTORIA — instrukcja
+
+1. Otwórz folder i kliknij dwukrotnie index.html, żeby zobaczyć stronę.
+2. PIN demonstracyjny: 2007.
+3. Otwórz script.js i na samej górze zmień:
+   - imie1 i imie2,
+   - pin,
+   - dataPoczatku (format RRRR-MM-DD).
+4. Dodaj zdjęcia do folderu "zdjecia" i nazwij je:
+   zdjecie1.jpg, zdjecie2.jpg, zdjecie3.jpg.
+5. Jeśli chcesz muzykę, dodaj plik MP3 do głównego folderu i nazwij go muzyka.mp3.
+   Muzyka uruchamia się po kliknięciu przycisku — przeglądarki blokują automatyczne odtwarzanie.
+6. Teksty wspomnień i listu możesz zmienić bezpośrednio w index.html.
+7. Aby wysłać stronę drugiej osobie, opublikuj cały folder na hostingu statycznym (np. GitHub Pages lub Netlify).
+   Nie wysyłaj samego index.html — potrzebne są też style.css, script.js i folder zdjecia.
+
+Ważne:
+- To jest szablon inspirowany układem z przesłanego TikToka: ekran PIN, strona historii, daty,
+  galeria, list, lista marzeń i finał.
+- Zdjęcia, muzyka i osobiste treści są przykładowe / do uzupełnienia.
+- PIN jest prostą blokadą po stronie przeglądarki, a nie zabezpieczeniem poufnych danych.

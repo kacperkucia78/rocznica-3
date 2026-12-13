@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100811">
+  <title>Nasza historia ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="hearts" aria-hidden="true"></div>
+
+  <main>
+    <section class="lock-screen" id="lockScreen">
+      <div class="lock-card">
+        <div class="tiny-label">TYLKO DLA NAS DWOJGA</div>
+        <div class="main-heart">♥</div>
+        <p class="eyebrow">mały kawałek naszego świata</p>
+        <h1><span id="nameOne">Twoje imię</span> <i>&</i> <span id="nameTwo">Jej imię</span></h1>
+        <p class="lock-copy">Wpisz nasz sekret, aby otworzyć<br>historię, którą tworzymy razem.</p>
+        <div class="pin-dots" id="pinDots"><span></span><span></span><span></span><span></span></div>
+        <div class="pin-pad" id="pinPad">
+          <button data-digit="1">1</button><button data-digit="2">2</button><button data-digit="3">3</button>
+          <button data-digit="4">4</button><button data-digit="5">5</button><button data-digit="6">6</button>
+          <button data-digit="7">7</button><button data-digit="8">8</button><button data-digit="9">9</button>
+          <button class="empty" disabled>♡</button><button data-digit="0">0</button><button id="backspace" aria-label="Usuń">⌫</button>
+        </div>
+        <p class="pin-hint" id="pinHint">KOD DO ODKRYCIA NASZEJ HISTORII</p>
+      </div>
+      <div class="lock-bottom">STWORZONE Z MIŁOŚCIĄ <span>♥</span></div>
+    </section>
+
+    <section class="story hidden" id="story">
+      <nav class="topbar">
+        <a class="brand" href="#home">our little universe <span>♥</span></a>
+        <div class="nav-right"><button class="music-toggle" id="musicToggle">♫ <span>Włącz muzykę</span></button><button class="sound-dot" id="muteToggle" aria-label="Wycisz">♪</button></div>
+      </nav>
+
+      <section class="hero" id="home">
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <p class="eyebrow">NASZA HISTORIA ZACZYNA SIĘ TUTAJ</p>
+          <h2><span id="heroOne">Twoje imię</span> <em>&</em><br><span id="heroTwo">Jej imię</span></h2>
+          <p class="hero-sub">Ta strona wygląda jak zwykła strona.<br>Dla mnie jest całym naszym światem.</p>
+          <a class="pink-button" href="#letter">Otwórz swoją niespodziankę <span>↘</span></a>
+          <div class="scroll-note">PRZEWIŃ POWOLI <span>↓</span></div>
+        </div>
+        <div class="hero-counter"><span>01</span> / NASZA OPOWIEŚĆ</div>
+      </section>
+
+      <section class="intro section-wrap">
+        <p class="eyebrow">JEST COŚ, CO CHCĘ CI POWIEDZIEĆ</p>
+        <h2>Nie szukałem idealnej historii.<br><em>Po prostu znalazłem Ciebie.</em></h2>
+        <p class="muted intro-text">I od tamtej chwili nawet zwyczajne dni stały się czymś, do czego chce się wracać.</p>
+        <div class="stats">
+          <div><strong id="daysTogether">∞</strong><span>dni, które są nasze</span></div>
+          <div><strong>1</strong><span>osoba, którą wybieram</span></div>
+          <div><strong>∞</strong><span>powodów, żeby Cię kochać</span></div>
+        </div>
+      </section>
+
+      <section class="section-wrap timeline-section" id="memories">
+        <div class="section-heading"><p class="eyebrow">MAŁE CHWILE, WIELKIE WSPOMNIENIA</p><h2>Nasze <em>ważne daty.</em></h2><p class="muted">Kilka momentów, które na zawsze zostaną ze mną.</p></div>
+        <div class="timeline">
+          <article class="memory-card">
+            <div class="memory-image image-one"><span>♡</span><small>WSPOMNIENIE 01</small></div>
+            <div class="memory-copy"><time>12.06.2023</time><h3>Pierwsze spotkanie</h3><p>Początek czegoś, czego wtedy jeszcze nie potrafiłem sobie wyobrazić. Zwykły dzień, który stał się wyjątkowy.</p></div>
+          </article>
+          <article class="memory-card reverse">
+            <div class="memory-image image-two"><span>✦</span><small>WSPOMNIENIE 02</small></div>
+            <div class="memory-copy"><time>18.08.2023</time><h3>Pierwsza wspólna podróż</h3><p>Nowe miejsca, dużo śmiechu i ta osoba obok, z którą nawet droga jest celem.</p></div>
+          </article>
+          <article class="memory-card">
+            <div class="memory-image image-three"><span>♥</span><small>WSPOMNIENIE 03</small></div>
+            <div class="memory-copy"><time>KAŻDY DZIEŃ</time><h3>Nasze małe rytuały</h3><p>Rozmowy bez końca, głupie żarty i chwile, które dla innych są niczym, a dla mnie znaczą wszystko.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-band"><span>“</span><p>Najpiękniejsze miejsce na świecie?<br><em>To, w którym jesteś Ty.</em></p><small>— ZAWSZE TWÓJ</small></section>
+
+      <section class="section-wrap gallery-section">
+        <div class="section-heading"><p class="eyebrow">ZATRZYMAJMY TE CHWILE</p><h2>Nasze małe <em>kadry.</em></h2><p class="muted">Tutaj będą zdjęcia, do których zawsze będziemy wracać.</p></div>
+        <div class="gallery">
+          <figure class="photo photo-tall"><img src="zdjecia/zdjecie1.jpg" onerror="this.style.display='none'" alt="Nasze wspomnienie"><figcaption>ulubiony moment ♡</figcaption></figure>
+          <figure class="photo"><img src="zdjecia/zdjecie2.jpg" onerror="this.style.display='none'" alt="Nasze wspomnienie"><figcaption>ty i ja</figcaption></figure>
+          <figure class="photo"><img src="zdjecia/zdjecie3.jpg" onerror="this.style.display='none'" alt="Nasze wspomnienie"><figcaption>bez powodu, po prostu razem</figcaption></figure>
+        </div>
+        <p class="photo-tip">Wskazówka: dodaj swoje zdjęcia do folderu <b>zdjecia</b> i nazwij je zdjecie1.jpg, zdjecie2.jpg oraz zdjecie3.jpg.</p>
+      </section>
+
+      <section class="letter-section" id="letter">
+        <div class="letter-card">
+          <p class="eyebrow">OTWÓRZ, KIEDY BĘDZIESZ GOTOWA</p>
+          <div class="letter-heart">♥</div>
+          <h2>Do Ciebie,<br><em>moja ulubiona Osobo.</em></h2>
+          <p class="letter-text">Nie zawsze potrafię ubrać w słowa to, co czuję, dlatego chciałem stworzyć coś, co zostanie z nami na dłużej. Dziękuję Ci za każdy uśmiech, każde przytulenie, każdą rozmowę i za to, że jesteś. Nie obiecuję, że każdy dzień będzie idealny. Obiecuję za to, że chcę przeżywać je razem z Tobą. Nawet te zwyczajne, nawet te trudniejsze. Bo właśnie z Tobą chcę tworzyć kolejne wspomnienia.</p>
+          <p class="signature">Kocham Cię. <span>♥</span></p>
+        </div>
+      </section>
+
+      <section class="dreams section-wrap">
+        <p class="eyebrow">JESZCZE TYLE PRZED NAMI</p><h2>Nasza lista <em>marzeń.</em></h2>
+        <div class="dream-list">
+          <label><input type="checkbox"> Zobaczyć razem zachód słońca nad morzem</label>
+          <label><input type="checkbox"> Pojechać spontanicznie w nieznane miejsce</label>
+          <label><input type="checkbox"> Zrobić album ze wspólnymi zdjęciami</label>
+          <label><input type="checkbox"> Spełniać małe i wielkie marzenia</label>
+        </div>
+      </section>
+
+      <section class="final-section">
+        <div class="final-heart">♥</div><p class="eyebrow">I TO JESZCZE NIE KONIEC</p>
+        <h2>Wybieram Ciebie.<br><em>Dzisiaj, jutro i zawsze.</em></h2>
+        <p>Chcesz napisać kolejny rozdział tej historii?</p>
+        <button class="pink-button" id="yesButton">Oczywiście, że tak ♥</button>
+        <p class="yes-message hidden" id="yesMessage">To dobrze, bo ja też. Bardziej, niż potrafię opisać. ♡</p>
+        <div class="qr-wrap"><div><p class="eyebrow">MAŁA PAMIĄTKA</p><h3>Zeskanuj mnie!</h3><p class="muted">Gdy strona będzie już opublikowana, możesz tu dodać kod QR prowadzący do naszej historii.</p></div><div class="qr-placeholder">♥<small>NASZA HISTORIA</small></div></div>
+      </section>
+      <footer>STWORZONE Z MIŁOŚCIĄ <span>♥</span> DLA NAS DWOJGA</footer>
+    </section>
+  </main>
+
+  <audio id="backgroundMusic" src="muzyka.mp3" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
